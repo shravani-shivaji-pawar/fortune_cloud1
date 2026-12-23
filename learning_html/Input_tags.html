@@ -1,0 +1,202 @@
+﻿
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Input and Semantic Tags</title>
+</head>
+<body>
+
+    <!-- HEADER: Defines the top section of a webpage -->
+    <header>
+        <h1>HTML Form Example</h1>
+    </header>
+
+    <!-- NAV: Defines navigation links -->
+    <nav>
+        <a href="#form">Form</a> |
+        <a href="#semantic">Semantic Tags</a>
+    </nav>
+
+    <!-- MAIN: Contains the main content of webpage -->
+    <main>
+
+        <!-- SECTION: Groups related content -->
+        <section id="form">
+
+            <h2>HTML Form and Input Tags</h2>
+
+            <!-- FORM: Creates a form to collect user information -->
+            <form action="#" method="post">
+
+                <!-- TEXT: Accepts normal text -->
+                <label>Name:</label>
+                <input type="text" name="name" placeholder="Enter name" required>
+                <br><br>
+
+                <!-- PASSWORD: Hides entered characters -->
+                <label>Password:</label>
+                <input type="password" name="password">
+                <br><br>
+
+                <!-- EMAIL: Accepts email address -->
+                <label>Email:</label>
+                <input type="email" name="email" required>
+                <br><br>
+
+                <!-- NUMBER: Accepts numbers -->
+                <label>Age:</label>
+                <input type="number" name="age" min="18" max="60">
+                <br><br>
+
+                <!-- TEL: Accepts telephone number -->
+                <label>Mobile:</label>
+                <input type="tel" name="mobile" maxlength="10">
+                <br><br>
+
+                <!-- URL: Accepts website address -->
+                <label>Website:</label>
+                <input type="url" name="website">
+                <br><br>
+
+                <!-- SEARCH: Creates a search input -->
+                <label>Search:</label>
+                <input type="search" name="search">
+                <br><br>
+
+                <!-- DATE: Selects date -->
+                <label>Date:</label>
+                <input type="date" name="date">
+                <br><br>
+
+                <!-- TIME: Selects time -->
+                <label>Time:</label>
+                <input type="time" name="time">
+                <br><br>
+
+                <!-- DATETIME-LOCAL: Selects date and time -->
+                <label>Date and Time:</label>
+                <input type="datetime-local" name="datetime">
+                <br><br>
+
+                <!-- MONTH: Selects month and year -->
+                <label>Month:</label>
+                <input type="month" name="month">
+                <br><br>
+
+                <!-- WEEK: Selects week and year -->
+                <label>Week:</label>
+                <input type="week" name="week">
+                <br><br>
+
+                <!-- COLOR: Selects a color -->
+                <label>Choose Color:</label>
+                <input type="color" name="color">
+                <br><br>
+
+                <!-- RANGE: Selects a value using slider -->
+                <label>Volume:</label>
+                <input type="range" name="volume" min="0" max="100">
+                <br><br>
+
+                <!-- CHECKBOX: Allows multiple selections -->
+                <label>Hobbies:</label>
+                <input type="checkbox" name="hobby" value="Reading"> Reading
+                <input type="checkbox" name="hobby" value="Dancing"> Dancing
+                <br><br>
+
+                <!-- RADIO: Allows only one selection in a group -->
+                <label>Gender:</label>
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+                <br><br>
+
+                <!-- FILE: Uploads a file -->
+                <label>Upload File:</label>
+                <input type="file" name="file" accept=".pdf,.jpg">
+                <br><br>
+
+                <!-- HIDDEN: Stores data not visible to user -->
+                <input type="hidden" name="student_id" value="101">
+
+                <!-- TEXTAREA: Accepts multiple lines of text -->
+                <label>Address:</label>
+                <textarea name="address" rows="3" cols="25"></textarea>
+                <br><br>
+
+                <!-- SELECT: Creates a dropdown list -->
+                <label>City:</label>
+                <select name="city">
+                    <option>Pune</option>
+                    <option>Mumbai</option>
+                    <option>Satara</option>
+                </select>
+                <br><br>
+
+                <!-- SUBMIT: Submits form data -->
+                <input type="submit" value="Submit">
+
+                <!-- RESET: Resets all form fields -->
+                <input type="reset" value="Reset">
+
+                <!-- BUTTON: Creates a clickable button -->
+                <input type="button" value="Click Me"
+                       onclick="alert('Hello!')">
+
+            </form>
+        </section>
+
+        <hr>
+
+        <!-- SEMANTIC TAGS: Give meaning and structure to webpage -->
+        <section id="semantic">
+
+            <h2>HTML Semantic Tags</h2>
+
+            <!-- ARTICLE: Independent content -->
+            <article>
+                <h3>About HTML</h3>
+                <p>HTML is used to create webpages.</p>
+            </article>
+
+            <!-- ASIDE: Additional information -->
+            <aside>
+                <p>HTML stands for HyperText Markup Language.</p>
+            </aside>
+
+            <!-- FIGURE: Contains image or illustration -->
+            <figure>
+                <img src="D:\github_projects\learning_html_dec2026\docs\file_example_JPG_500kB.jpg" alt="Sample Image" width="150">
+
+                <!-- FIGCAPTION: Gives caption to image -->
+                <figcaption>HTML Example Image</figcaption>
+            </figure>
+
+            <!-- MARK: Highlights text -->
+            <p>HTML is <mark>important</mark> for web development.</p>
+
+            <!-- TIME: Represents date or time -->
+            <p>Today is <time datetime="2026-12-23">23 December 2026</time>.</p>
+
+            <!-- DETAILS: Creates expandable information -->
+            <details>
+                <!-- SUMMARY: Heading of details -->
+                <summary>What is HTML?</summary>
+                <p>HTML is a markup language used to create webpages.</p>
+            </details>
+
+            <!-- ADDRESS: Contact information -->
+            <address>
+                Contact: example@gmail.com
+            </address>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER: Defines bottom section of webpage -->
+    <footer>
+        <p>Copyright 2026 HTML Example</p>
+    </footer>
+
+</body>
+</html>
